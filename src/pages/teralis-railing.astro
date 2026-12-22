@@ -28,14 +28,14 @@ const services = [
 
 const process = [
   { n:'01', t:'Kirim Foto & Ukuran',       d:'Foto jendela atau area tangga dari beberapa sudut sudah cukup untuk memulai diskusi dan estimasi awal.' },
-  { n:'02', t:'Survey & Ukur ke Lokasi',   d:'Tim datang gratis untuk mengukur dimensi jendela, tinggi tangga, dan kondisi dinding tempat pemasangan.' },
+  { n:'02', t:'Survey & Ukur ke Lokasi',   d:'Setelah harga dan model cocok, tim datang gratis untuk mengukur dimensi jendela, tinggi tangga, dan kondisi dinding tempat pemasangan.' },
   { n:'03', t:'Fabrikasi di Workshop',     d:'Teralis atau railing diproduksi sesuai ukuran hasil survey. Setiap potongan dicek agar presisi.' },
   { n:'04', t:'Pemasangan & Finishing',    d:'Dipasang langsung di lokasi. Titik bor dan pengikat disesuaikan dengan material dinding agar terpasang kokoh.' },
 ]
 
 const faqs = [
   { q:'Berapa harga pasang teralis jendela per lubang?',
-    a:'Harga biasanya dihitung per m² atau per unit jendela, tergantung ukuran dan model. Untuk jendela ukuran standar 80×120 cm, estimasi mulai dari Rp 350.000–600.000 per unit. Hubungi kami untuk survey gratis dan penawaran yang lebih akurat.' },
+    a:'Harga biasanya dihitung per m² atau per unit jendela, tergantung ukuran dan model. Teralis jendela minimalis mulai dari Rp 550.000 per meter, pintu teralis (plat eser) mulai Rp 1.500.000 per meter, dan railing tangga stainless mulai Rp 1.250.000 per meter. Kirim foto dan ukuran untuk penawaran yang lebih akurat. Pembayaran: DP 50% di awal, pelunasan setelah pekerjaan selesai.' },
   { q:'Apa perbedaan teralis besi dan teralis stainless?',
     a:'Teralis besi lebih murah dan mudah dibentuk untuk model khusus, tetapi perlu dicat ulang secara berkala untuk mencegah karat. Teralis stainless lebih tahan korosi, tampilan lebih bersih dan modern, tetapi harganya lebih tinggi. Untuk area basah atau outdoor, stainless lebih disarankan.' },
   { q:'Apakah railing tangga bisa dibuat untuk rumah minimalis modern?',
@@ -46,7 +46,7 @@ const faqs = [
     a:'Untuk rumah dengan 4–6 jendela, produksi dan pemasangan biasanya selesai dalam 2–3 hari kerja setelah survey. Jika dikombinasikan dengan railing tangga, perkiraan waktu 3–5 hari kerja. Jadwal dapat berubah tergantung antrean dan ketersediaan material.' },
 ]
 
-const areas = ['Bintaro','Ciledug','Tangerang Selatan','Pesanggrahan','Kebayoran Lama','Ciputat','Pondok Aren','Serpong']
+const areas = ['Tangerang Selatan','Jakarta Selatan','Depok','Kota Tangerang','Kabupaten Tangerang']
 
 const jsonLd = {
   '@context':'https://schema.org',
@@ -80,7 +80,7 @@ const jsonLd = {
       <span class="lp-divider">|</span>
       <span>📞 <a href="tel:+6282113114498">0821-1311-4498</a></span>
       <span class="lp-divider">|</span>
-      <span>✅ Survey &amp; Estimasi Gratis</span>
+      <span>✅ Survey Gratis Setelah Harga &amp; Model Cocok</span>
     </div>
   </div>
 
@@ -190,8 +190,8 @@ const jsonLd = {
         </div>
         <div class="lp-gallery-stat-card" style="--delay:220ms;">
           <p>Estimasi Harga Mulai</p>
-          <h3>Rp 350rb</h3>
-          <span>Per unit teralis jendela ukuran standar. Railing tangga stainless mulai Rp 600rb/m. Survey gratis.</span>
+          <h3>Rp 550rb/m</h3>
+          <span>Teralis jendela minimalis per meter. Railing tangga stainless mulai Rp 1,25 jt/m. DP 50%.</span>
         </div>
       </div>
     </section>
@@ -251,7 +251,7 @@ const jsonLd = {
     <div class="lp-usp-strip">
       <div class="container lp-usp-grid">
         {[
-          { icon:'🔍', t:'Survey Gratis', d:'Tim datang ke lokasi untuk ukur jendela, tangga, dan kondisi dinding tempat pemasangan.' },
+          { icon:'🔍', t:'Survey Gratis', d:'Gratis setelah harga dan model cocok. Tim datang ke lokasi untuk ukur jendela, tangga, dan kondisi dinding tempat pemasangan.' },
           { icon:'⚙️', t:'Besi & Stainless', d:'Pilihan sesuai anggaran dan lokasi — besi untuk indoor, stainless untuk outdoor dan area basah.' },
           { icon:'📐', t:'Ukuran Presisi', d:'Setiap unit dibuat sesuai ukuran hasil ukur lapangan — bukan produk generik yang dipotong di tempat.' },
           { icon:'🔩', t:'Pemasangan Kuat', d:'Fisher bolt dan angkur disesuaikan material dinding agar terpasang kokoh dan tidak goyang.' },
@@ -289,13 +289,13 @@ const jsonLd = {
         <header class="lp-section-head" data-reveal>
           <p class="lp-kicker">Estimasi Harga</p>
           <h2>Kisaran harga sebagai gambaran awal sebelum survey.</h2>
-          <p>Harga final ditentukan setelah survey lokasi — tergantung ukuran jendela, model teralis, dan material.</p>
+          <p>Harga final ditentukan setelah survey lokasi — tergantung ukuran, model, dan material. DP 50% di awal.</p>
         </header>
         <div class="lp-pricing-grid">
           {[
-            { label:'Teralis Jendela Besi', size:'Per unit jendela', range:'Rp 350 – 600 rb', note:'Ukuran standar 80×120 cm' },
-            { label:'Teralis Paket Rumah', size:'4–6 jendela', range:'Rp 2 – 4 jt', note:'Paket ekonomis per rumah', popular:true },
-            { label:'Railing Tangga Stainless', size:'Per meter lari', range:'Rp 600 rb – 1,2 jt/m', note:'Tergantung profil dan model' },
+            { label:'Teralis Jendela Besi', size:'Per meter', range:'Mulai Rp 550 rb/m', note:'Model minimalis, besi hollow' },
+            { label:'Pintu Teralis (Plat Eser)', size:'Per meter', range:'Mulai Rp 1,5 jt/m', note:'Pintu teralis geser/plat eser', popular:true },
+            { label:'Railing Tangga Stainless', size:'Per meter lari', range:'Mulai Rp 1,25 jt/m', note:'Tergantung profil dan model' },
           ].map((p, i) => (
             <div class={`lp-price-card${p.popular ? ' lp-price-popular' : ''}`} data-reveal style={`--delay:${i * 100}ms;`}>
               {p.popular && <span class="lp-popular-badge">Terpopuler</span>}
@@ -361,7 +361,7 @@ const jsonLd = {
     <section class="lp-section lp-area-section">
       <div class="container" data-reveal>
         <p class="lp-kicker">Area Layanan</p>
-        <h2 class="lp-area-h">Jasa teralis dan railing tersedia di Bintaro dan sekitarnya.</h2>
+        <h2 class="lp-area-h">Jasa teralis dan railing melayani Tangerang Selatan, Jakarta Selatan, Depok, dan Tangerang.</h2>
         <ul class="lp-area-chips">
           {areas.map(a => <li>{a}</li>)}
         </ul>

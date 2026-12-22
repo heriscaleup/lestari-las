@@ -31,25 +31,25 @@ const services = [
 
 const process = [
   { n:'01', t:'Konsultasi & Kirim Referensi', d:'Kirim foto pagar yang disukai dan ukuran kasar area via WhatsApp untuk mendapatkan gambaran dan estimasi awal.' },
-  { n:'02', t:'Survey & Ukur Lapangan',       d:'Tim datang gratis untuk mengukur panjang, tinggi, kondisi pondasi, dan titik pemasangan agar hasilnya presisi.' },
+  { n:'02', t:'Survey & Ukur Lapangan',       d:'Setelah harga dan model cocok, tim datang gratis untuk mengukur panjang, tinggi, kondisi pondasi, dan titik pemasangan agar hasilnya presisi.' },
   { n:'03', t:'Fabrikasi di Workshop',         d:'Rangka, bilah, dan pintu diproduksi di workshop. Semua sambungan las diperiksa sebelum pengecatan akhir.' },
   { n:'04', t:'Pemasangan & Finishing',        d:'Pagar dan pintu dipasang di lokasi. Finishing cat terakhir dilakukan di tempat untuk hasil terbaik.' },
 ]
 
 const faqs = [
   { q:'Berapa harga pasang pagar besi minimalis per meter?',
-    a:'Harga bervariasi tergantung model, tinggi, dan ketebalan material. Untuk model minimalis standar, estimasi mulai dari Rp 400.000–800.000 per meter. Harga final ditentukan setelah survey dan bergantung pada detail desain yang dipilih.' },
+    a:'Harga bervariasi tergantung model, tinggi, dan ketebalan material. Untuk model minimalis standar, harga mulai dari Rp 750.000 per meter. Harga final ditentukan setelah survey dan bergantung pada detail desain yang dipilih. Pembayaran: DP 50% di awal, pelunasan setelah pekerjaan selesai.' },
   { q:'Apa perbedaan pagar besi hollow dan besi solid?',
     a:'Besi hollow lebih ringan dan mudah dibentuk untuk model minimalis modern. Besi solid lebih berat dan terasa lebih kokoh secara fisik. Untuk pagar rumah tinggal, hollow galvanis sudah cukup kuat jika dikombinasikan dengan rangka yang baik.' },
   { q:'Apakah pintu pagar bisa dibuat otomatis?',
     a:'Bisa. Kami menyediakan pintu pagar yang siap dipasang motor otomatis dari pihak ketiga. Konstruksi dan ukuran pintu disesuaikan dengan spesifikasi motor. Informasikan saat konsultasi agar desain pintu sesuai.' },
   { q:'Berapa lama pengerjaan pagar besi untuk rumah standar?',
-    a:'Untuk pagar rumah tinggal ukuran 10–15 meter beserta pintu pagar, biasanya selesai dalam 3–5 hari kerja setelah survey dan DP. Ukuran lebih besar atau desain lebih kompleks memerlukan waktu lebih lama.' },
+    a:'Untuk pagar rumah tinggal ukuran 10–15 meter beserta pintu pagar, biasanya selesai dalam 3–5 hari kerja setelah survey dan DP 50%. Ukuran lebih besar atau desain lebih kompleks memerlukan waktu lebih lama.' },
   { q:'Finishing cat seperti apa yang cocok untuk pagar luar ruang?',
     a:'Kami menggunakan cat alkyd atau epoxy dengan primer anti karat sebelum lapisan akhir. Warna hitam doff paling populer untuk tampilan minimalis. Persiapan permukaan yang baik (amplas/primer) membuat cat tahan lebih lama.' },
 ]
 
-const areas = ['Bintaro','Ciledug','Tangerang Selatan','Pesanggrahan','Kebayoran Lama','Ciputat','Pondok Aren','Serpong']
+const areas = ['Tangerang Selatan','Jakarta Selatan','Depok','Kota Tangerang','Kabupaten Tangerang']
 
 const jsonLd = {
   '@context':'https://schema.org',
@@ -83,7 +83,7 @@ const jsonLd = {
       <span class="lp-divider">|</span>
       <span>📞 <a href="tel:+6282113114498">0821-1311-4498</a></span>
       <span class="lp-divider">|</span>
-      <span>✅ Survey &amp; Estimasi Gratis</span>
+      <span>✅ Survey Gratis Setelah Harga &amp; Model Cocok</span>
     </div>
   </div>
 
@@ -190,8 +190,8 @@ const jsonLd = {
         </div>
         <div class="lp-gallery-stat-card" style="--delay:220ms;">
           <p>Estimasi Harga Mulai</p>
-          <h3>Rp 400rb/m</h3>
-          <span>Pagar minimalis hollow galvanis. Harga paket pagar + pintu mulai Rp 5 juta. Survey gratis, harga tertulis.</span>
+          <h3>Rp 750rb/m</h3>
+          <span>Pagar minimalis hollow galvanis. Harga paket pagar + pintu mulai Rp 5 juta. DP 50%, harga tertulis sebelum dikerjakan.</span>
         </div>
       </div>
     </section>
@@ -251,7 +251,7 @@ const jsonLd = {
     <div class="lp-usp-strip">
       <div class="container lp-usp-grid">
         {[
-          { icon:'🔍', t:'Survey Gratis', d:'Tim datang ke lokasi untuk ukur dan cek kondisi pondasi serta titik pemasangan tiang.' },
+          { icon:'🔍', t:'Survey Gratis', d:'Gratis setelah harga dan model cocok. Tim datang ke lokasi untuk ukur dan cek kondisi pondasi serta titik pemasangan tiang.' },
           { icon:'🛡️', t:'Material Anti Karat', d:'Besi hollow galvanis atau solid dengan primer dan cat alkyd tahan cuaca luar ruang.' },
           { icon:'📋', t:'Harga Transparan', d:'Penawaran tertulis sebelum pengerjaan dimulai — tidak ada biaya tersembunyi.' },
           { icon:'⚡', t:'Bisa Akses Otomatis', d:'Pintu pagar bisa disiapkan untuk dipasang motor otomatis di kemudian hari.' },
@@ -289,11 +289,11 @@ const jsonLd = {
         <header class="lp-section-head" data-reveal>
           <p class="lp-kicker">Estimasi Harga</p>
           <h2>Kisaran harga sebagai gambaran awal sebelum survey.</h2>
-          <p>Harga final ditentukan setelah survey — bergantung pada panjang area, model, dan ketebalan material.</p>
+          <p>Harga final ditentukan setelah survey — bergantung pada panjang area, model, dan ketebalan material. DP 50% di awal.</p>
         </header>
         <div class="lp-pricing-grid">
           {[
-            { label:'Pagar Minimalis Standar', size:'Per meter lari', range:'Rp 400 – 600 rb/m', note:'Hollow galvanis, model bilah vertikal' },
+            { label:'Pagar Minimalis Standar', size:'Per meter lari', range:'Mulai Rp 750 rb/m', note:'Hollow galvanis, model bilah vertikal' },
             { label:'Pagar + Pintu Swing 1 Daun', size:'Paket standar', range:'Rp 5 – 8 jt', note:'Pagar 8 m + 1 pintu swing', popular:true },
             { label:'Pintu Lipat Besi Garasi', size:'Per unit', range:'Rp 3 – 6 jt', note:'Tergantung lebar dan sistem rel' },
           ].map((p, i) => (
@@ -361,7 +361,7 @@ const jsonLd = {
     <section class="lp-section lp-area-section">
       <div class="container" data-reveal>
         <p class="lp-kicker">Area Layanan</p>
-        <h2 class="lp-area-h">Jasa pagar besi dan pintu pagar tersedia di Bintaro dan sekitarnya.</h2>
+        <h2 class="lp-area-h">Jasa pagar besi dan pintu pagar melayani Tangerang Selatan, Jakarta Selatan, Depok, dan Tangerang.</h2>
         <ul class="lp-area-chips">
           {areas.map(a => <li>{a}</li>)}
         </ul>
